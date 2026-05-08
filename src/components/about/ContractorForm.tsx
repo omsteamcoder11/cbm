@@ -105,7 +105,7 @@ export default function ContractorForm({ onNext }: ContractorFormProps) {
           boxShadow: '0 4px 6px -1px rgba(0,0,0,0.1)'
         }}>
           <div style={{ marginBottom: '40px' }}>
-            <Image src="/logos/cbm2.png" alt="CBM" width={350} height={100} priority
+            <Image src="/logos/cbm2.webp" alt="CBM" width={350} height={100} priority
               style={{ objectFit: 'contain', marginLeft: '-10px', maxWidth: '100%', height: 'auto' }} />
           </div>
 

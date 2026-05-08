@@ -13,7 +13,7 @@ export default function ContactHeroBanner() {
         style={{
           position: "absolute",
           inset: 0,
-          backgroundImage: `url('/images/contact-banner.jpg')`,
+          backgroundImage: `url('/images/contact-banner.webp')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}

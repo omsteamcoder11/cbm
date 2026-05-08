@@ -47,7 +47,7 @@ export default function PaidOnTime() {
         <div className="image-wrapper">
           <Image
             // Updated to the exact filename from your latest screenshot
-            src="/images/paid on time.jpg" 
+            src="/images/paid on time.webp" 
             alt="Ensuring contractors are paid on time"
             fill
             sizes="(max-width: 991px) 100vw, 45vw"

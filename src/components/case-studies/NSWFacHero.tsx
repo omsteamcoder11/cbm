@@ -5,7 +5,7 @@ export default function NSWFacilitiesHero() {
   return (
     <section style={{ position: "relative", width: "100%", overflow: "hidden" }} className="hero-section">
       <Image
-        src="/images/case-childcare.jpg"
+        src="/images/childcare.webp"
         alt="NSW Facilities Manager - CBM Facilities Group"
         fill
         priority

@@ -95,7 +95,7 @@ export default function AlwaysAccountable() {
         {/* Image */}
         <div className="aa-col aa-img-box">
           <img
-            src="/images/accountable.jpg"
+            src="/images/accountable.webp"
             alt="Always Accountable"
           />
         </div>

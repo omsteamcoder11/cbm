@@ -119,7 +119,7 @@ export default function Beneficial() {
         clipPath: "polygon(15% 0, 100% 0, 100% 100%, 0 100%)",
       }}>
         <img
-          src="/images/beneficial-outcomes.jpg"
+          src="/images/beneficial-outcomes.webp"
           alt="Beneficial Outcomes"
           style={{
             width: "100%",

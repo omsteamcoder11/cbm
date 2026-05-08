@@ -46,7 +46,7 @@ export default function TrackRecord() {
             {/* Main Image */}
             <div style={{ position: "relative", borderRadius: "24px", overflow: "hidden", boxShadow: "0 25px 50px rgba(0,0,0,0.15)" }}>
               <img
-                src="/images/cbm-office.jpg"
+                src="/images/cbm-office.webp"
                 alt="CBM Office"
                 style={{ width: "100%", height: "440px", objectFit: "cover", objectPosition: "center top", display: "block" }}
               />
@@ -64,7 +64,7 @@ export default function TrackRecord() {
                 boxShadow: "0 8px 24px rgba(0,0,0,0.25)",
               }}>
                 <img
-                  src="/images/cbm-office.jpg"
+                  src="/images/cbm-office.webp"
                   alt="CBM Team"
                   style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center top" }}
                 />

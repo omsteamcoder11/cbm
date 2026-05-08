@@ -4,19 +4,19 @@ import Link from "next/link";
 
 const moreCases = [
   {
-    image: "/images/case-arborist.jpg",
+    image: "/images/arborist.webp",
     tag: "SERVICE PARTNER",
     title: "Arborist Services/Vegetation",
     href: "/case-studies/arborist",
   },
   {
-    image: "/images/case-plumbing.jpg",
+    image: "/images/plumber1.webp",
     tag: "SERVICE PARTNER",
     title: "Plumbing",
     href: "/case-studies/plumbing",
   },
   {
-    image: "/images/case-grounds1.jpg",
+    image: "/images/ground2.webp",
     tag: "SERVICE PARTNER",
     title: "Grounds Maintenance",
     href: "/case-studies/grounds-maintenance-1",

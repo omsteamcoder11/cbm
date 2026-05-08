@@ -8,7 +8,7 @@ export default function ClientsHeroBanner() {
       background: "#0d1b2a",
     }}>
       <img
-        src="/images/clients-hero.jpg"
+        src="/images/clients-hero.webp"
         alt="Our Clients"
         style={{
           position: "absolute",

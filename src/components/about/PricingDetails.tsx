@@ -72,7 +72,7 @@ export default function PricingDetails({ onBack, onNext }: PricingDetailsProps) 
 
       <div className="pricing-card">
         <div style={{ marginBottom: '40px' }}>
-          <Image src="/logos/cbm2.png" alt="CBM Group" width={350} height={100} priority style={{ objectFit: 'contain', marginLeft: '-10px', maxWidth: '100%' }} />
+          <Image src="/logos/cbm2.webp" alt="CBM Group" width={350} height={100} priority style={{ objectFit: 'contain', marginLeft: '-10px', maxWidth: '100%' }} />
         </div>
 
         <h1 style={{ fontSize: '2rem', fontWeight: 700, color: '#334155', marginBottom: '8px' }}>Pricing Details</h1>

@@ -11,7 +11,7 @@ export default function BecomeContractorHero() {
     }}>
       {/* Background Image */}
       <Image
-        src="/images/become-contractor.jpg"
+        src="/images/become-contractor.webp"
         alt="Become a CBM Service Partner"
         fill
         priority

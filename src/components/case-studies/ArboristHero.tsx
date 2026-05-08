@@ -20,7 +20,7 @@ export default function ArboristHero() {
       overflow: "hidden",
     }}>
       <img
-        src="/images/case-arborist.jpg"
+        src="/images/arborist.webp"
         alt="Arborist Services"
         style={{
           width: "100%",

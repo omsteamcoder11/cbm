@@ -90,7 +90,7 @@ export default function MissionSection() {
           }}
         >
           <img
-            src="/images/mision.png" 
+            src="/images/mision.webp" 
             alt="Our Mission"
             style={{
               width: "100%",
@@ -100,7 +100,7 @@ export default function MissionSection() {
               borderRadius: "0px", // Ensured no rounded corners on the image itself
             }}
             onError={(e) => {
-              console.error("Image not found at /images/mision.png");
+              console.error("Image not found at /images/mision.webp");
             }}
           />
         </div>

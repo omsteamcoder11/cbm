@@ -18,13 +18,12 @@ export default function RailCorridorHero() {
       style={{
         position: "relative",
         width: "100%",
-        height: isMobile ? "320px" : "520px",
+        height: isMobile ? "320px" : "650px",
         overflow: "hidden",
       }}
     >
-      {/* Background Image using Next.js Image */}
       <Image
-        src="/images/case-rail.jpg"
+        src="/images/railcorridor1.webp"
         alt="Project in Rail Corridor"
         fill
         priority
@@ -33,37 +32,23 @@ export default function RailCorridorHero() {
           objectPosition: "center",
         }}
       />
-
-      {/* Dark gradient overlay */}
       <div
         style={{
           position: "absolute",
           inset: 0,
-          background:
-            "linear-gradient(to bottom, rgba(0,0,0,0.18) 0%, rgba(0,0,0,0.65) 100%)",
+          background: "linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.05) 50%, transparent 100%)",
           zIndex: 1,
         }}
       />
-
-      {/* Bottom-left content */}
       <div
         style={{
           position: "absolute",
-          bottom: isMobile ? "28px" : "48px",
+          bottom: isMobile ? "28px" : "80px",
           left: isMobile ? "24px" : "80px",
-          right: isMobile ? "24px" : "auto",
           zIndex: 2,
         }}
       >
-        {/* Tags */}
-        <div
-          style={{
-            display: "flex",
-            gap: "8px",
-            marginBottom: "14px",
-            flexWrap: "wrap",
-          }}
-        >
+        <div style={{ display: "flex", gap: "8px", marginBottom: "14px" }}>
           {["CLIENT", "RAIL"].map((tag) => (
             <span
               key={tag}
@@ -74,7 +59,6 @@ export default function RailCorridorHero() {
                 fontWeight: 700,
                 padding: "5px 16px",
                 borderRadius: "999px",
-                fontFamily: "Arial, sans-serif",
                 letterSpacing: "0.06em",
               }}
             >
@@ -82,37 +66,17 @@ export default function RailCorridorHero() {
             </span>
           ))}
         </div>
-
-        {/* Title with left blue bar */}
-        <div
-          style={{
-            display: "flex",
-            alignItems: "stretch",
-            gap: "16px",
-          }}
-        >
-          {/* Blue vertical bar */}
-          <div
-            style={{
-              width: "4px",
-              minHeight: isMobile ? "44px" : "60px",
-              backgroundColor: "#2563eb",
-              borderRadius: "2px",
-              flexShrink: 0,
-            }}
-          />
-
-          {/* Title */}
+        <div style={{ display: "flex", alignItems: "stretch", gap: "16px" }}>
+          <div style={{ width: "4px", backgroundColor: "#2563eb", borderRadius: "2px", flexShrink: 0 }} />
           <h1
             style={{
-              fontSize: isMobile ? "1.75rem" : "2.8rem",
+              fontSize: isMobile ? "1.75rem" : "3rem",
               fontWeight: 900,
               color: "#ffffff",
               margin: 0,
-              fontFamily: "Arial Black, Arial, sans-serif",
-              lineHeight: 1.15,
-              textShadow: "0 2px 12px rgba(0,0,0,0.45)",
-              maxWidth: isMobile ? "100%" : "620px",
+              fontFamily: "Arial Black, sans-serif",
+              lineHeight: 1.1,
+              textShadow: "0 2px 8px rgba(0,0,0,0.5)",
             }}
           >
             Project in Rail Corridor

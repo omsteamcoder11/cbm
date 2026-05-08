@@ -9,7 +9,7 @@ export default function SolutionsHeroBanner() {
     }}>
       {/* Background Image */}
       <img
-        src="/images/solutions-hero.jpg"
+        src="/images/solutions-hero.webp"
         alt="Solutions"
         style={{
           position: "absolute",

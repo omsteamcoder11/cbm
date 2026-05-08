@@ -10,7 +10,7 @@ export default function QualitySafetyHeroBanner() {
       <div style={{
         position: "absolute",
         inset: 0,
-        backgroundImage: `url('/images/quality-safety-hero.jpg')`,
+        backgroundImage: `url('/images/quality-safety-hero.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }} />

@@ -1,92 +1,19 @@
 export default function ComplianceHeroBanner() {
   return (
-    <>
-      <section
-        className="compliance-hero-banner"
+    <section className="relative h-[280px] sm:h-[380px] md:h-[480px] lg:h-[520px] w-full overflow-hidden">
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          position: "relative",
-          width: "100%",
-          overflow: "hidden",
-          height: "520px",
+          backgroundImage: `url('/images/compliance.webp')`
         }}
-      >
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            backgroundImage: `url('/images/compliance.jpg')`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            background: "linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.2) 100%)",
-          }}
-        />
-        <div
-          className="banner-title"
-          style={{
-            position: "absolute",
-            bottom: "40px",
-            left: "64px",
-            display: "flex",
-            alignItems: "center",
-            gap: "16px",
-          }}
-        >
-          <div
-            className="banner-bar"
-            style={{
-              width: "4px",
-              height: "56px",
-              backgroundColor: "#6abf4b",
-              borderRadius: "999px",
-              flexShrink: 0,
-            }}
-          />
-          <h1
-            style={{
-              fontSize: "clamp(28px, 5vw, 56px)",
-              fontWeight: "900",
-              color: "#ffffff",
-              letterSpacing: "-0.5px",
-              margin: 0,
-              lineHeight: "1.1",
-            }}
-          >
-            Compliance & Certification
-          </h1>
-        </div>
-      </section>
-
-      <style>{`
-        @media (max-width: 768px) {
-          .compliance-hero-banner {
-            height: 320px !important;
-          }
-          .banner-title {
-            bottom: 24px !important;
-            left: 20px !important;
-            gap: 10px !important;
-          }
-          .banner-bar {
-            height: 36px !important;
-          }
-        }
-        @media (max-width: 480px) {
-          .compliance-hero-banner {
-            height: 260px !important;
-          }
-          .banner-title {
-            bottom: 18px !important;
-            left: 16px !important;
-          }
-        }
-      `}</style>
-    </>
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/20" />
+      <div className="absolute bottom-8 left-6 sm:bottom-10 sm:left-8 md:left-16 flex items-center gap-4">
+        <div className="w-1 h-10 sm:h-14 bg-[#6abf4b] rounded-full" />
+        <h1 className="text-3xl sm:text-4xl md:text-6xl font-black text-white tracking-tight">
+          Compliance & Certification
+        </h1>
+      </div>
+    </section>
   );
 }

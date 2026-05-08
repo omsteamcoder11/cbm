@@ -187,7 +187,7 @@ export default function EliteNavbar() {
               transition: "all 0.3s ease",
             }}>
               <Image
-                src="/logos/cbm2.png"
+                src="/logos/cbm2.webp"
                 alt="CBM Managed Group"
                 width={240}
                 height={72}
@@ -357,7 +357,7 @@ export default function EliteNavbar() {
                 borderBottom: "3px solid #6abf4b",
               }}>
                 <Image
-                  src="/logos/cbm2.png"
+                  src="/logos/cbm2.webp"
                   alt="CBM"
                   width={150}
                   height={42}

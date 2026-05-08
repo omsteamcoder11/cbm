@@ -11,7 +11,7 @@ export default function FacilitiesOperationsManagerPage() {
           { label: "CLIENT" },
           { label: "RETAIL" },
         ]}
-        imageSrc="/images/facilities-coordinator-hero.jpg"
+        imageSrc="/images/seniormanager2.webp"
         imageAlt="Facilities Coordinator"
       />
       <AnimatedSection>

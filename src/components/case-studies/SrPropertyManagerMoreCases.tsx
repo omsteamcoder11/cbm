@@ -3,9 +3,9 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 
 const moreCases = [
-  { image: "/images/case-heritage.jpg", tags: ["CLIENT", "RAIL"], title: "Senior Property Officer", href: "/case-studies/senior-property-officer" },
-  { image: "/images/case-station.jpg", tags: ["CLIENT", "RAIL"], title: "Facilities Officer", href: "/case-studies/facilities-officer" },
-  { image: "/images/case-rail.jpg", tags: ["CLIENT", "RAIL"], title: "Project in Rail Corridor", href: "/case-studies/rail-corridor" },
+  { image: "/images/senoir.webp", tags: ["CLIENT", "RAIL"], title: "Senior Property Officer", href: "/case-studies/senior-property-officer" },
+  { image: "/images/officer.webp", tags: ["CLIENT", "RAIL"], title: "Facilities Officer", href: "/case-studies/facilities-officer" },
+  { image: "/images/railcorridor1.webp", tags: ["CLIENT", "RAIL"], title: "Project in Rail Corridor", href: "/case-studies/rail-corridor" },
 ];
 
 export default function SrPropertyMoreCases() {

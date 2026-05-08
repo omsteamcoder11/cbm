@@ -13,7 +13,7 @@ export default function VisionHeroBanner() {
         style={{
           position: "absolute",
           inset: 0,
-          backgroundImage: `url('/images/vision-banner.jpg')`,
+          backgroundImage: `url('/images/vision-banner.webp')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}

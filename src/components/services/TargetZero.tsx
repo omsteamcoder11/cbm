@@ -34,7 +34,7 @@ export default function TargetZero() {
         borderRadius: isMobile ? "12px" : "0",
       }}>
         <img
-          src="/images/target-zero.jpg"
+          src="/images/target-zero.webp"
           alt="Target Zero"
           style={{
             width: "100%",

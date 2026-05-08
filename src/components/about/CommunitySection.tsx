@@ -41,7 +41,7 @@ export default function CommunitySection() {
           borderRadius: "0px", // Removed rounded corners
         }}>
           <img
-            src="/images/community.jpg"
+            src="/images/community.webp"
             alt="Community Empowerment"
             style={{
               width: "100%",

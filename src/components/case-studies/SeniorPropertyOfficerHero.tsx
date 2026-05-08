@@ -14,7 +14,7 @@ export default function SeniorPropertyOfficerHero() {
     >
       {/* Background Image - Next.js optimized */}
       <Image
-        src="/images/case-heritage.jpg"
+        src="/images/senoir.webp"
         alt="Senior Property Officer - CBM Facilities Group"
         fill
         priority

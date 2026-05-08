@@ -4,7 +4,7 @@ export default function HeroBanner() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('/images/hero-banner.jpg')`
+          backgroundImage: `url('/images/hero-banner.webp')`
         }}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/20" />

@@ -356,7 +356,7 @@ const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {    if (!image
               >
                 <div className={`rh-corner-accent ${isVisible ? 'visible' : ''}`} />
                 <div className="rh-image-frame">
-                  <img src="/images/founders.jpg" alt="John and Maree Richards — CBM Founders" />
+                  <img src="/images/founders.webp" alt="John and Maree Richards — CBM Founders" />
                   <div className="rh-image-overlay" />
                 </div>
                 <div className={`rh-badge ${isVisible ? 'visible' : ''}`}>

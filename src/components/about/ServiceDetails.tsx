@@ -86,7 +86,7 @@ export default function ServiceDetails({ onBack, onNext }: ServiceDetailsProps) 
 
       <div className="form-card">
         <div style={{ marginBottom: '40px' }}>
-          <Image src="/logos/cbm2.png" alt="Logo" width={350} height={100} priority style={{ objectFit: 'contain', maxWidth: '100%' }} />
+          <Image src="/logos/cbm2.webp" alt="Logo" width={350} height={100} priority style={{ objectFit: 'contain', maxWidth: '100%' }} />
         </div>
 
         <h1 style={{ fontSize: '2rem', fontWeight: 700, color: '#334155', marginBottom: '32px' }}>Service Details and Locations</h1>

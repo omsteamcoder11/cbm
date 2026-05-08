@@ -32,7 +32,7 @@ export default function ProtectingYourAssets() {
             clipPath: "polygon(0 0, 94% 0, 100% 100%, 0 100%)",
           }}>
             <Image
-              src="/images/protecting-assets.png"
+              src="/images/protecting-assets.webp"
               alt="CBM technician performing asset maintenance"
               fill
               style={{ objectFit: "cover", objectPosition: "center" }}

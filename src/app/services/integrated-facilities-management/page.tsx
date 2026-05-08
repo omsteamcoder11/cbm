@@ -10,7 +10,7 @@ export default function IntegratedFacilitiesManagementPage() {
     <>
       <HeroBanner
         title="Integrated Facilities Management"
-        imageSrc="/images/hero-banner.jpg"
+        imageSrc="/images/hero-banner.webp"
         imageAlt="Aerial coastal view"
       />
       <AnimatedSection><ManagementSolutions /></AnimatedSection>

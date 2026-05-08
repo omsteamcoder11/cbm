@@ -31,7 +31,7 @@ export default function SolutionsFocus() {
         clipPath: "polygon(0 0, 85% 0, 100% 100%, 0 100%)",
       }}>
         <img
-          src="/images/solutions-focus.jpg"
+          src="/images/solutions-focus.webp"
           alt="Solutions Focus"
           style={{
             width: "100%",

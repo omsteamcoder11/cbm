@@ -20,7 +20,7 @@ export default function GroundsMaintenanceHero2() {
       overflow: "hidden",
     }}>
       <img
-        src="/images/case-grounds2.jpg"
+        src="/images/ground5.webp"
         alt="Grounds Maintenance"
         style={{
           width: "100%",

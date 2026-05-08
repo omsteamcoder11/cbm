@@ -22,7 +22,7 @@ export default function BankingDetails({ onBack, onNext }: BankingDetailsProps) 
         <div className="bd-card">
           <div style={{ marginBottom: '40px' }}>
             <Image 
-              src="/logos/cbm2.png" 
+              src="/logos/cbm2.webp" 
               alt="CBM Group" 
               width={350} 
               height={100} 

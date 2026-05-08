@@ -20,7 +20,7 @@ export default function FacilitiesOfficerHero() {
       overflow: "hidden",
     }}>
       <img
-        src="/images/case-station.jpg"
+        src="/images/officer.webp"
         alt="Facilities Officer"
         style={{
           width: "100%",

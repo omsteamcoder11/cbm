@@ -31,7 +31,7 @@ export default function ManagementSolutions() {
         clipPath: "polygon(0 0, 85% 0, 100% 100%, 0 100%)",
       }}>
         <img
-          src="/images/management-solutions.jpg"
+          src="/images/management-solutions.webp"
           alt="Management Solutions"
           style={{
             width: "100%",

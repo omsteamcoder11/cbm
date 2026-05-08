@@ -13,7 +13,7 @@ export default function StrategicAssetHeroBanner() {
         style={{
           position: "absolute",
           inset: 0,
-          backgroundImage: `url('/images/strategic-asset.jpg')`,
+          backgroundImage: `url('/images/strategic-asset.webp')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}

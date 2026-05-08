@@ -109,7 +109,7 @@ export default function SafetyEvaluation({ onBack, onNext }: SafetyEvaluationPro
           {/* Logo */}
           <div style={{ marginBottom: '40px' }}>
             <Image
-              src="/logos/cbm2.png"
+              src="/logos/cbm2.webp"
               alt="CBM Group"
               width={350}
               height={100}

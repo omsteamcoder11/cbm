@@ -9,7 +9,7 @@ const services = [
       "We'll take the stress out of managing and coordinating multiple trades for your sites and projects.",
     description2:
       "We strive to achieve synergy across the delivery of services through reliable responsiveness, consistent communication and systematic quality control so you'll have more time to achieve your business objectives.",
-    image: "/images/integrated-facilities.jpg",
+    image: "/images/integrated-facilities.webp",
     link: "/services/integrated-facilities-management",
     tag: "Facilities",
   },
@@ -19,7 +19,7 @@ const services = [
       "Increase your capacity to do business by putting your assets in qualified hands. No matter how broad your asset base, we can coordinate and implement the necessary trades to maintain your assets through preventative and proactive maintenance.",
     description2:
       "You'll benefit from reduced downtime, regular auditing, timely upgrades and lower operational costs in the long term.",
-    image: "/images/strategic-asset.jpg",
+    image: "/images/strategic-asset.webp",
     link: "/services/strategic-asset-management",
     tag: "Asset Care",
   },
@@ -29,7 +29,7 @@ const services = [
       "We foster mutually beneficial partnerships built on integrity and respect. This helps us generate a quality management process that values good work and builds trust between our partners and invested stakeholders.",
     description2:
       "Naturally, the safety of both clients and team members is paramount, so we are continually identifying, assessing and minimising risk across facilities.",
-    image: "/images/quality-safety.jpg",
+    image: "/images/quality-safety.webp",
     link: "/services/quality-safety-risk-management",
     tag: "Safety",
   },
@@ -39,7 +39,7 @@ const services = [
       "Get more time to focus on business strategies = enable growth and fulfill potential.",
     description2:
       "Our solutions-focused approach to all facets of management is systematically and strategically designed for better business outcomes. If you're experiencing any of the following issues, engage CBM for reliable, affordable and efficient solutions.",
-    image: "/images/solutions.jpg",
+    image: "/images/solutions.webp",
     link: "/services/solutions",
     tag: "Growth",
   },

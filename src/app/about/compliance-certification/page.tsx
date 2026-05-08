@@ -6,8 +6,7 @@ import AnimatedSection from "@/components/shared/AnimatedSection";
 
 export default function CompliancePageClient() {
   return (
-    <main style={{ paddingTop: "80px", background: "#ffffff", display: "flex", flexDirection: "column" }}>
-      <ComplianceHeroBanner />
+<main style={{ background: "#ffffff", display: "flex", flexDirection: "column" }}>      <ComplianceHeroBanner />
       <AnimatedSection><ComplianceAssured /></AnimatedSection>
       <AnimatedSection><AlwaysAccountable /></AnimatedSection>
       <AnimatedSection><Qualitycontrol /></AnimatedSection>

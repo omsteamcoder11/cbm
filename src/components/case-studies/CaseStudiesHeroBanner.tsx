@@ -8,7 +8,7 @@ export default function CaseStudiesHeroBanner() {
       background: "#0d1b2a",
     }}>
       <img
-        src="/images/case-studies-hero.jpg"
+        src="/images/case-studies-hero.webp"
         alt="Case Studies"
         style={{
           position: "absolute",

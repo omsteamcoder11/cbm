@@ -20,21 +20,20 @@ export default function CarpentryHero() {
       overflow: "hidden",
     }}>
       <img
-        src="/images/case-carpentry.jpg"
-        alt="Carpentry"
+src="/images/carpentry3.webp"        alt="Carpentry"
         style={{
           width: "100%",
           height: "100%",
           objectFit: "cover",
-          objectPosition: "center",
-          display: "block",
+       objectPosition: "center",
+display: "block",
+filter: "brightness(1.1) saturate(1.2)",
         }}
       />
       <div style={{
         position: "absolute",
         inset: 0,
-        background: "linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.55) 100%)",
-      }} />
+background: "linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.35) 100%)",    }} />
       <div style={{
         position: "absolute",
         bottom: isMobile ? "32px" : "60px",

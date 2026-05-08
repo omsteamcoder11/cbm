@@ -20,7 +20,7 @@ export default function WHSCoordinatorHero() {
       overflow: "hidden",
     }}>
       <img
-        src="/images/case-train.jpg"
+        src="/images/workhealth.webp"
         alt="Work Health and Safety Coordinator"
         style={{
           width: "100%",

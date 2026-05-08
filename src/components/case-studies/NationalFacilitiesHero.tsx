@@ -23,7 +23,7 @@ export default function NationalFacilitiesHero() {
       }}
     >
       <Image
-        src="/images/case-finance.jpg"
+        src="/images/nationalmanager.webp"
         alt="National Facilities Manager"
         fill
         priority

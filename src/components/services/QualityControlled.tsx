@@ -106,7 +106,7 @@ export default function QualityControlled() {
           {/* Image */}
           <div className="qc-image-container">
             <Image
-              src="/images/qualitycontrolled.jpg"
+              src="/images/qualitycontrolled.webp"
               alt="CBM quality controlled worker"
               fill
               style={{ objectFit: "cover", objectPosition: "center top" }}

@@ -9,7 +9,7 @@ interface PageHeroProps {
 
 export default function PageHero({
   title,
-  backgroundImage = "/images/services-bg.png",
+  backgroundImage = "/images/services-bg.webp",
 }: PageHeroProps) {
   const [loaded, setLoaded] = useState(false);
 

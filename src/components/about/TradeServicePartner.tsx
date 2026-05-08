@@ -101,7 +101,7 @@ export default function TradeServicePartner() {
         {/* ── Right: Image ── */}
         <div className="partner-image-wrapper">
           <Image
-            src="/images/why cbm.png"
+            src="/images/why cbm.webp"
             alt="CBM Technician working"
             fill
             sizes="(max-width: 991px) 100vw, 50vw"

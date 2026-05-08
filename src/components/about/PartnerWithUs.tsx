@@ -155,7 +155,7 @@ export default function PartnerWithUs() {
             {/* Left — Image with diagonal edge */}
             <div className="partner-image">
               <img
-                src="/images/handshake.jpg"
+                src="/images/handshake.webp"
                 alt="Partner With Us"
               />
             </div>

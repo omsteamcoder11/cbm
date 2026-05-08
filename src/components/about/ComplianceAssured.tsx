@@ -79,7 +79,7 @@ export default function ComplianceAssured() {
         <div className="ca-column">
           <div className="ca-image-box">
             <img
-              src="/images/compilanceassured.jpg"
+              src="/images/compilanceassured.webp"
               alt="Compliance Assured"
             />
             <div className="ca-badge">

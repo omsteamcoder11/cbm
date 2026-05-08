@@ -78,7 +78,7 @@ export default function PreventativeProactive() {
             clipPath: "polygon(6% 0%, 100% 0%, 100% 100%, 0% 100%)",
           }}>
             <Image
-              src="/images/gardenerpruning.jpg"
+              src="/images/gardenerpruning.webp"
               alt="CBM preventative maintenance"
               fill
               style={{ objectFit: "cover", objectPosition: "center top" }}

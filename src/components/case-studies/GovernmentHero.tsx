@@ -23,7 +23,7 @@ export default function GovernmentHero() {
       }}
     >
       <Image
-        src="/images/case-government.jpg"
+        src="/images/facilityofficer.webp"
         alt="Facility Coordinator – Government Offices"
         fill
         priority

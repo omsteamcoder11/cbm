@@ -20,7 +20,7 @@ export default function PlumbingHero() {
       overflow: "hidden",
     }}>
       <img
-        src="/images/case-plumbing.jpg"
+        src="/images/plumber1.webp"
         alt="Plumbing"
         style={{
           width: "100%",

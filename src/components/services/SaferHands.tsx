@@ -139,7 +139,7 @@ export default function SaferHands() {
           {/* RIGHT: Image with diagonal LEFT edge */}
           <div className="sh-image-container">
             <Image
-              src="/images/safer-hands.jpg"
+              src="/images/safer-hands.webp"
               alt="CBM Safer Hands"
               fill
               style={{ objectFit: "cover", objectPosition: "center top" }}

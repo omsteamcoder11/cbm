@@ -6,7 +6,7 @@ export default function ServicesPage() {
     <main>
       <PageHero
         title="Our Services"
-        backgroundImage="/images/services-bg.jpg"
+        backgroundImage="/images/services-bg.webp"
       />
       <ServicesSection />
     </main>

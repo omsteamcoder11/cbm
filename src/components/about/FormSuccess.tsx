@@ -127,7 +127,7 @@ ${safetyAnswers}
         maxWidth: "500px", width: "100%", textAlign: "center",
         boxShadow: "0 10px 30px rgba(0,0,0,0.1)",
       }}>
-        <Image src="/logos/cbm2.png" alt="CBM" width={250} height={70} priority
+        <Image src="/logos/cbm2.webp" alt="CBM" width={250} height={70} priority
           style={{ objectFit: "contain", maxWidth: "100%", marginBottom: "32px" }} />
         <div style={{ fontSize: "64px", marginBottom: "16px" }}>✅</div>
         <h1 style={{ fontSize: "1.8rem", fontWeight: 800, color: "#1e3a8a", marginBottom: "12px" }}>

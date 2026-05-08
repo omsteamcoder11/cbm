@@ -23,7 +23,7 @@ export default function FieldOperationsHero() {
       }}
     >
       <Image
-        src="/images/case-retail.jpg"
+        src="/images/supervisior.webp"
         alt="Field Operations Supervisor"
         fill
         priority

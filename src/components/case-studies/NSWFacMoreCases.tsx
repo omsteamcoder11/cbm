@@ -3,9 +3,9 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 
 const moreCases = [
-  { image: "/images/case-finance.jpg", tags: ["CLIENT", "FINANCE"], title: "National Facilities Manager", href: "/case-studies/national-facilities-manager" },
-  { image: "/images/case-government.jpg", tags: ["CLIENT", "GOVERNMENT"], title: "Facility Coordinator – Government Offices", href: "/case-studies/facility-coordinator-government" },
-  { image: "/images/case-retail2.jpg", tags: ["CLIENT", "RETAIL"], title: "Facilities Operations Manager", href: "/case-studies/facilities-operations-manager" },
+  { image: "/images/nationalmanager.webp", tags: ["CLIENT", "FINANCE"], title: "National Facilities Manager", href: "/case-studies/national-facilities-manager" },
+  { image: "/images/facilitycoordiantor.webp", tags: ["CLIENT", "GOVERNMENT"], title: "Facility Coordinator – Government Offices", href: "/case-studies/facility-coordinator-government" },
+  { image: "/images/facilitycoordiantor.webp", tags: ["CLIENT", "RETAIL"], title: "Facilities Coordinator", href: "/case-studies/facilities-operations-manager" },
 ];
 
 export default function NSWFacilitiesMoreCases() {

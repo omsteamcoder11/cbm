@@ -27,7 +27,7 @@ export default function CaseStudyHeroBanner({
           width: "100%",
           height: "100%",
           objectFit: "cover",
-          objectPosition: "center",
+          objectPosition: "top",
           display: "block",
           filter: "brightness(1.1) saturate(1.15)",
         }}

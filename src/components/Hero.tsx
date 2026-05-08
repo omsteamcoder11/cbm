@@ -50,7 +50,7 @@ export default function Hero() {
           position: absolute;
           inset: 0;
           z-index: 0;
-          background-image: url('/images/mainbg.png');
+          background-image: url('/images/mainbg.webp');
           background-size: cover;
           background-position: center;
           transition: opacity 1.5s ease-in-out;

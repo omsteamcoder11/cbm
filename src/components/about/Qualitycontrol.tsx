@@ -65,7 +65,7 @@ export default function Qualitycontrol() {
         {/* Image */}
         <div className="qc-col qc-img-box">
           <img
-            src="/images/locksmith-bright.jpg"
+            src="/images/locksmith-bright.webp"
             alt="Tradesperson working on door lock"
           />
         </div>

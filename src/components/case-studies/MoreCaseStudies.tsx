@@ -15,20 +15,19 @@ interface MoreCaseStudiesProps {
 }
 
 const allCases: CaseStudyCard[] = [
-  { image: "/images/case-rail.jpg", tags: ["CLIENT", "RAIL"], title: "Project in Rail Corridor", href: "/case-studies/rail-corridor" },
-  { image: "/images/case-finance.jpg", tags: ["CLIENT", "FINANCE"], title: "National Facilities Manager", href: "/case-studies/national-facilities-manager" },
-  { image: "/images/case-retail.jpg", tags: ["CLIENT", "RETAIL"], title: "Field Operations Supervisor", href: "/case-studies/field-operations-supervisor" },
-  { image: "/images/case-government.jpg", tags: ["CLIENT", "GOVERNMENT"], title: "Facility Coordinator – Government Offices", href: "/case-studies/facility-coordinator-government" },
-  { image: "/images/case-grounds1.jpg", tags: ["SERVICE PARTNER"], title: "Grounds Maintenance", href: "/case-studies/grounds-maintenance-1" },
-  { image: "/images/case-carpentry.jpg", tags: ["SERVICE PARTNER"], title: "Carpentry", href: "/case-studies/carpentry" },
-  { image: "/images/case-plumbing.jpg", tags: ["SERVICE PARTNER"], title: "Plumbing", href: "/case-studies/plumbing" },
-  { image: "/images/case-arborist.jpg", tags: ["SERVICE PARTNER"], title: "Arborist Services/Vegetation", href: "/case-studies/arborist" },
-  { image: "/images/case-station.jpg", tags: ["CLIENT", "RAIL"], title: "Facilities Officer", href: "/case-studies/facilities-officer" },
-  { image: "/images/case-train.jpg", tags: ["CLIENT", "RAIL"], title: "Work Health and Safety Coordinator", href: "/case-studies/whs-coordinator" },
-  { image: "/images/case-heritage.jpg", tags: ["CLIENT", "RAIL"], title: "Senior Property Officer", href: "/case-studies/senior-property-officer" },
-  { image: "/images/case-rail2.jpg", tags: ["CLIENT", "RAIL"], title: "Senior Property Manager", href: "/case-studies/senior-property-manager" },
-  { image: "/images/case-childcare.jpg", tags: ["CLIENT", "CHILDCARE"], title: "NSW Facilities Manager", href: "/case-studies/nsw-facilities-manager" },
-  { image: "/images/case-retail2.jpg", tags: ["CLIENT", "RETAIL"], title: "Facilities Operations Manager", href: "/case-studies/facilities-operations-manager" },
+{ image: "/images/railcorridor1.webp", tags: ["CLIENT", "RAIL"], title: "Project in Rail Corridor", href: "/case-studies/rail-corridor" },  { image: "/images/nationalmanager.webp", tags: ["CLIENT", "FINANCE"], title: "National Facilities Manager", href: "/case-studies/national-facilities-manager" },
+  { image: "/images/supervisior.webp", tags: ["CLIENT", "RETAIL"], title: "Field Operations Supervisor", href: "/case-studies/field-operations-supervisor" },
+  { image: "/images/facilitycoordiantor.webp", tags: ["CLIENT", "GOVERNMENT"], title: "Facility Coordinator – Government Offices", href: "/case-studies/facility-coordinator-government" },
+  { image: "/images/ground2.webp", tags: ["SERVICE PARTNER"], title: "Grounds Maintenance", href: "/case-studies/grounds-maintenance-1" },
+  { image: "/images/carpentry3.webp", tags: ["SERVICE PARTNER"], title: "Carpentry", href: "/case-studies/carpentry" },
+  { image: "/images/plumber1.webp", tags: ["SERVICE PARTNER"], title: "Plumbing", href: "/case-studies/plumbing" },
+  { image: "/images/arborist.webp", tags: ["SERVICE PARTNER"], title: "Arborist Services/Vegetation", href: "/case-studies/arborist" },
+  { image: "/images/officer.webp", tags: ["CLIENT", "RAIL"], title: "Facilities Officer", href: "/case-studies/facilities-officer" },
+  { image: "/images/workhealth.webp", tags: ["CLIENT", "RAIL"], title: "Work Health and Safety Coordinator", href: "/case-studies/whs-coordinator" },
+  { image: "/images/senoir.webp", tags: ["CLIENT", "RAIL"], title: "Senior Property Officer", href: "/case-studies/senior-property-officer" },
+  { image: "/images/seniorpropertymanager.webp", tags: ["CLIENT", "RAIL"], title: "Senior Property Manager", href: "/case-studies/senior-property-manager" },
+  { image: "/images/childcare.webp", tags: ["CLIENT", "CHILDCARE"], title: "NSW Facilities Manager", href: "/case-studies/nsw-facilities-manager" },
+  { image: "/images/facilitycoordiantor.webp", tags: ["CLIENT", "RETAIL"], title: "Facilities Coordinator", href: "/case-studies/facilities-operations-manager" },
 ];
 
 export default function MoreCaseStudies({ exclude }: MoreCaseStudiesProps) {

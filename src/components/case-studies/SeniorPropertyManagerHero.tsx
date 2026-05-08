@@ -5,7 +5,7 @@ export default function SeniorPropertyManagerHero() {
   return (
     <section style={{ position: "relative", width: "100%", overflow: "hidden" }} className="hero-section">
       <Image
-        src="/images/case-rail2.jpg"
+        src="/images/seniorpropertymanager.webp"
         alt="Senior Property Manager - CBM Facilities Group"
         fill
         priority

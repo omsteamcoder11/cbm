@@ -95,7 +95,7 @@ export default function Disclaimer({ onBack, onNext }: DisclaimerProps) {
 
           {/* Logo */}
           <div style={{ marginBottom: '40px' }}>
-            <Image src="/logos/cbm2.png" alt="CBM Group" width={300} height={80} priority
+            <Image src="/logos/cbm2.webp" alt="CBM Group" width={300} height={80} priority
               style={{ objectFit: 'contain', maxWidth: '100%', height: 'auto' }} />
           </div>
 

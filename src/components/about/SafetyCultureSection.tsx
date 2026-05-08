@@ -68,7 +68,7 @@ export default function SafetyCultureSection() {
         }}>
           <img
             // Updated to matching image from your project files
-            src="/images/quality-safety-hero.jpg" 
+            src="/images/quality-safety-hero.webp" 
             alt="Safety Culture"
             style={{
               width: "100%",
@@ -78,7 +78,7 @@ export default function SafetyCultureSection() {
               borderRadius: "0px", // Removed rounded corners
             }}
             onError={(e) => {
-              console.error("Image not found at /images/quality-safety-hero.jpg");
+              console.error("Image not found at /images/quality-safety-hero.webp");
             }}
           />
         </div>
